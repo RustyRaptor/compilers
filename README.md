@@ -28,6 +28,16 @@ make clean && make          # gcc + flex + bison -> ./lab9
 Inputs and the assembly produced for them sit side by side (`test1.decaf` / `test1.asm`), which makes the tests
 diffable without a harness.
 
+## Licence
+
+MIT.
+
+---
+
+<sub>The "What's in here" and "Build and run" sections of this README were written by an AI assistant (Particle-1) on
+the maintainer's behalf on 2026-12-01, by reading the lab folders. The course handout below is the maintainer's own
+and the 2021 code is entirely theirs; corrections welcome.</sub>
+
 ## Tools
 - Flex
   - Lexical analysis tool. Takes text as input and generates tokens
